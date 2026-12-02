@@ -91,6 +91,7 @@ class IndexMinPQ:
 
 class DijkstraSP:
     # algs4: DijkstraSP — infinito real e distâncias inteiras
+    
 
     def __init__(self, g, s):
         self.distTo = [float("inf")] * g.V
